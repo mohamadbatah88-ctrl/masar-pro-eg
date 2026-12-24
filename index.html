@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مسار برو | Masar Pro</title>
+<meta name="theme-color" content="#1B263B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مسار برو">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="net"></canvas>
+
+<div id="lock">
+  <form class="card lock" id="lockForm">
+    <img src="icons/icon-192.png" alt="">
+    <h2>مسار برو</h2>
+    <div class="en">MASAR PRO</div>
+    <p id="lockHint">أدخل الرقم السري</p>
+    <input id="email" type="email" class="hidden" placeholder="البريد الإلكتروني" autocomplete="username">
+    <input id="pass" type="password" placeholder="••••" autocomplete="current-password" required>
+    <button class="btn gold">دخول</button>
+  </form>
+</div>
+
+<div class="app hidden" id="app">
+  <aside>
+    <div class="brand"><img src="icons/icon-192.png" alt=""><div><b>مسار برو</b><small>MASAR PRO</small></div></div>
+    <div id="sideNav" style="display:contents"></div>
+    <div class="foot">إدارة حسابات النقل واللوجستيات</div>
+  </aside>
+  <main>
+    <header>
+      <div class="mbrand"><img src="icons/icon-192.png" alt=""><b>مسار برو</b></div>
+      <div><h1 id="title"></h1><p id="subtitle"></p></div>
+      <div class="tools">
+        <span class="badge" id="sync"></span>
+        <button class="btn" data-act="theme" id="themeBtn" aria-label="تبديل الوضع"></button>
+        <button class="btn" data-act="lock" aria-label="قفل">🔒</button>
+      </div>
+    </header>
+    <section id="view"></section>
+  </main>
+  <nav class="bottom" id="bottomNav"></nav>
+  <button class="btn gold fab" data-act="add" data-col="trips">+ رحلة</button>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toast" class="hidden"></div>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/background.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
